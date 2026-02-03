@@ -21,6 +21,7 @@ This project aims to understand and introduce the fundamental concepts of Git an
 | `git pull`  | Retrieves and merges the most recent changes from the remote repository to the local machine.  |
 | `git branch`  | Lists all branches within the project. |
 | `git switch `  |The modern command used to switch between branches.   |
+|`git diff`|It shows you exactly which lines of code you changed before saving them.|
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdd25hyNQOMs4Xx1Cv_A_oaT0zagfSWlXMBA&s)
 
